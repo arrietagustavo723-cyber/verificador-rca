@@ -44,8 +44,12 @@ st.markdown("""
         padding: 20px;
         border-radius: 10px;
         background: white;
+        color: black;
         box-shadow: 0 4px 6px rgba(0,0,0,0.1);
         margin-bottom: 20px;
+    }
+    .resumen-box h3, .resumen-box p {
+        color: black;
     }
 </style>
 """, unsafe_allow_html=True)
